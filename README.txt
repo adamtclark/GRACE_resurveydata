@@ -3,3 +3,12 @@ Data and survey metadata for vegetation surveys conducted as part of the GRAssla
 Associated with the paper:
 "GRACE Resurvey of Central European Grassland Vegetation to study the Impacts of Country-Level Landscape Dynamics on Biodiversity" by Verena Haring, Gabriele Midolo, Petr Keil, Milan Chytrý, Franz Essl, Emma Shih Mendez, Elisa Padulosi, Dariia Borovyk, Friederike Wölke, Veronika Kalusová, Zdenka Preislerová, Barbora Chmelová, Eliška Jagošová, Georg Hörmann, Helena Schwaiger, Julian Pleyer, Marie Vymazalová, Matouš Marek, Nicolas Türk, Vojtěch Sobotka, and Adam Thomas Clark.
 
+
+Contents:
+GRACE_SurveyForm_2025.pdf is the form filled out by surveyors in the field as part of resurvey work
+GRACE_Survey_Protocol_SHARE.pdf is the written protocol explaining field survey methods to the surveyors
+Historical_Metadata.csv includes metadata about historical sites and surveys
+Historical_Species_Data.csv includes information about species and taxonomic standardization for the historical surveys
+Plot_Coordinates.csv coordinates for survey and resurvey sites
+Resurvey_Metadata.csv metadata about resurvey sites and surveys
+Resurvey_Species_Data_260507.csv includes information about species and taxonomic standardization for the resurveys
