@@ -1,1 +1,5 @@
 Data and survey metadata for vegetation surveys conducted as part of the GRAssland Communities Experiment (GRACE), a Weave cooperative project of the Austrian Science Foundation (FWF project number: I 6578) and the Czech Science Foundation (GAČR project number: 24-14299L). This research was funded in whole or in part by the Austrian Science Fund (FWF) 10.55776/I6578. For open access purposes, the author has applied a CC BY public copyright license to any author accepted manuscript version arising from this submission.
+
+Associated with the paper:
+"GRACE Resurvey of Central European Grassland Vegetation to study the Impacts of Country-Level Landscape Dynamics on Biodiversity" by Verena Haring, Gabriele Midolo, Petr Keil, Milan Chytrý, Franz Essl, Emma Shih Mendez, Elisa Padulosi, Dariia Borovyk, Friederike Wölke, Veronika Kalusová, Zdenka Preislerová, Barbora Chmelová, Eliška Jagošová, Georg Hörmann, Helena Schwaiger, Julian Pleyer, Marie Vymazalová, Matouš Marek, Nicolas Türk, Vojtěch Sobotka, and Adam Thomas Clark.
+
