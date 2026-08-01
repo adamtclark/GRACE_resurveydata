@@ -12,3 +12,4 @@ Historical_Species_Data.csv includes information about species and taxonomic sta
 Plot_Coordinates.csv coordinates for survey and resurvey sites
 Resurvey_Metadata.csv metadata about resurvey sites and surveys
 Resurvey_Species_Data_260507.csv includes information about species and taxonomic standardization for the resurveys
+Supplementary_M_2.pdf are supplementary tables and figures from the Haring et al. paper
